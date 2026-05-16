@@ -8,7 +8,7 @@
  * Unauthorized copying, distribution, modification, or use of this
  * file, via any medium, is strictly prohibited.
  */
-package io.carvetrace.adapters.kafka;
+package com.carvetrace.adapters.kafka;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

@@ -8,11 +8,11 @@
  * Unauthorized copying, distribution, modification, or use of this
  * file, via any medium, is strictly prohibited.
  */
-package io.carvetrace.adapters.kafka;
+package com.carvetrace.adapters.kafka;
 
-import io.carvetrace.witness.core.EventSource;
-import io.carvetrace.witness.core.OffsetCommittable;
-import io.carvetrace.witness.core.RawEvent;
+import com.carvetrace.witness.core.EventSource;
+import com.carvetrace.witness.core.OffsetCommittable;
+import com.carvetrace.witness.core.RawEvent;
 import java.time.Duration;
 import java.util.HashMap;
 import java.util.Map;

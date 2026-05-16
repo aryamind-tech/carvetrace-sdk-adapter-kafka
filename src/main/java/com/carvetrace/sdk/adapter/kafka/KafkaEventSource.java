@@ -2,9 +2,9 @@
  * Copyright (c) 2026 Aryamind SARL
  * Licensed under the Apache License, Version 2.0
  */
-package io.carvetrace.sdk.adapter.kafka;
+package com.carvetrace.sdk.adapter.kafka;
 
-import io.carvetrace.sdk.adapter.EventSource;
+import com.carvetrace.sdk.adapter.EventSource;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.Collections;

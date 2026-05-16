@@ -8,11 +8,11 @@
  * Unauthorized copying, distribution, modification, or use of this
  * file, via any medium, is strictly prohibited.
  */
-package io.carvetrace.adapters.kafka;
+package com.carvetrace.adapters.kafka;
 
-import io.carvetrace.witness.core.EventSource;
-import io.carvetrace.witness.core.EventSourceFactory;
-import io.carvetrace.witness.core.SourceConfig;
+import com.carvetrace.witness.core.EventSource;
+import com.carvetrace.witness.core.EventSourceFactory;
+import com.carvetrace.witness.core.SourceConfig;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -22,7 +22,7 @@ import java.util.Objects;
 
 /**
  * SPI factory for {@link KafkaEventSource}. Registered via {@code
- * META-INF/services/io.carvetrace.witness.core.EventSourceFactory}; discovered by the Witness server at
+ * META-INF/services/com.carvetrace.witness.core.EventSourceFactory}; discovered by the Witness server at
  * startup. Per the Option B distribution model ({@code SPEC_DECISIONS.md} D25 / D31) exactly one
  * {@link EventSourceFactory} should be on the classpath in any given Docker image — for the {@code
  * aryamind/carvetrace-witness:0.1.0-kafka} image, that's this factory.

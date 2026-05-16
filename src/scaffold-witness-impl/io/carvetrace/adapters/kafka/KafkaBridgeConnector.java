@@ -8,9 +8,9 @@
  * Unauthorized copying, distribution, modification, or use of this
  * file, via any medium, is strictly prohibited.
  */
-package io.carvetrace.adapters.kafka;
+package com.carvetrace.adapters.kafka;
 
-import io.carvetrace.adapters.core.CarvetraceConnector;
+import com.carvetrace.adapters.core.CarvetraceConnector;
 
 /**
  * Adapter that bridges between a Kafka topic and an Carvetrace producer chain. Direction (Kafka -&gt;

@@ -2,13 +2,13 @@
  * Copyright (c) 2026 Aryamind SARL
  * Licensed under the Apache License, Version 2.0
  */
-package io.carvetrace.sdk.adapter.kafka;
+package com.carvetrace.sdk.adapter.kafka;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
-import io.carvetrace.sdk.adapter.EventSource;
+import com.carvetrace.sdk.adapter.EventSource;
 import org.junit.jupiter.api.Test;
 
 class KafkaEventSourceTest {

@@ -8,9 +8,9 @@
  * Unauthorized copying, distribution, modification, or use of this
  * file, via any medium, is strictly prohibited.
  */
-package io.carvetrace.adapters.kafka;
+package com.carvetrace.adapters.kafka;
 
-import io.carvetrace.witness.core.SourceConfig;
+import com.carvetrace.witness.core.SourceConfig;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;

@@ -8,7 +8,7 @@
  * Unauthorized copying, distribution, modification, or use of this
  * file, via any medium, is strictly prohibited.
  */
-package io.carvetrace.adapters.kafka;
+package com.carvetrace.adapters.kafka;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -44,7 +44,7 @@ final class OffsetTracker {
 
     /**
      * Record that we observed an event at {@code (tp, offset)}. Called by the Kafka poller before
-     * it builds the {@link io.carvetrace.witness.core.RawEvent}.
+     * it builds the {@link com.carvetrace.witness.core.RawEvent}.
      */
     synchronized void observe(TopicPartition tp, long offset, String sourcePosition) {
         sourcePositionToTp.put(sourcePosition, tp);

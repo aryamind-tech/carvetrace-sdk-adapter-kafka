@@ -8,11 +8,11 @@
  * Unauthorized copying, distribution, modification, or use of this
  * file, via any medium, is strictly prohibited.
  */
-package io.carvetrace.adapters.kafka;
+package com.carvetrace.adapters.kafka;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import io.carvetrace.witness.core.RawEvent;
+import com.carvetrace.witness.core.RawEvent;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Properties;
@@ -37,7 +37,7 @@ import org.testcontainers.utility.DockerImageName;
  *   <li>Events produced into Kafka are delivered through the EventSource callback.
  *   <li>{@link KafkaEventSource#commitDurable(long)} advances offsets so a fresh consumer group
  *       does NOT re-read events whose HLC has been committed.
- *   <li>The {@link io.carvetrace.witness.core.OffsetCommittable} contract is honoured — offsets that were
+ *   <li>The {@link com.carvetrace.witness.core.OffsetCommittable} contract is honoured — offsets that were
  *       observed but not yet HLC-stamped are NOT committed.
  * </ul>
  *
