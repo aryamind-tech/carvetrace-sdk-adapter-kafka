@@ -1,7 +1,7 @@
 /*
  * Copyright (c) 2026 Aryamind SARL. All rights reserved.
  *
- * This file is part of Onde commercial software.
+ * This file is part of Carvetrace commercial software.
  * Use is governed by the proprietary license at the repository root
  * (see LICENSE file). Commercial license terms apply.
  *
@@ -13,7 +13,7 @@ package io.carvetrace.adapters.kafka;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-import io.onde.witness.core.SourceConfig;
+import io.carvetrace.witness.core.SourceConfig;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -36,12 +36,12 @@ class KafkaEventSourceFactoryTest {
                         Map.of(
                                 "bootstrap_servers", List.of("broker1:9092"),
                                 "topics", List.of("payments"),
-                                "consumer_group", "onde-witness"));
+                                "consumer_group", "carvetrace-witness"));
         assertThat(parsed).isInstanceOf(KafkaSourceConfig.class);
         KafkaSourceConfig kafka = (KafkaSourceConfig) parsed;
         assertThat(kafka.bootstrapServers()).containsExactly("broker1:9092");
         assertThat(kafka.topics()).containsExactly("payments");
-        assertThat(kafka.consumerGroup()).isEqualTo("onde-witness");
+        assertThat(kafka.consumerGroup()).isEqualTo("carvetrace-witness");
         assertThat(kafka.startingOffset()).isEqualTo(KafkaSourceConfig.StartingOffset.EARLIEST);
         assertThat(kafka.pollTimeoutMs()).isEqualTo(KafkaSourceConfig.DEFAULT_POLL_TIMEOUT_MS);
         assertThat(kafka.maxPollRecords()).isEqualTo(KafkaSourceConfig.DEFAULT_MAX_POLL_RECORDS);

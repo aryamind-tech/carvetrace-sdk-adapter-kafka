@@ -1,7 +1,7 @@
 /*
  * Copyright (c) 2026 Aryamind SARL. All rights reserved.
  *
- * This file is part of Onde commercial software.
+ * This file is part of Carvetrace commercial software.
  * Use is governed by the proprietary license at the repository root
  * (see LICENSE file). Commercial license terms apply.
  *
@@ -10,7 +10,7 @@
  */
 package io.carvetrace.adapters.kafka;
 
-import io.onde.witness.core.SourceConfig;
+import io.carvetrace.witness.core.SourceConfig;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
@@ -25,7 +25,7 @@ import java.util.Objects;
  *   type: kafka
  *   bootstrap_servers: ["broker1:9092", "broker2:9092"]
  *   topics: ["payments", "orders"]
- *   consumer_group: onde-witness-prod
+ *   consumer_group: carvetrace-witness-prod
  *   starting_offset: earliest
  *   poll_timeout_ms: 1000
  *   max_poll_records: 500

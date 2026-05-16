@@ -1,7 +1,7 @@
 /*
  * Copyright (c) 2026 Aryamind SARL. All rights reserved.
  *
- * This file is part of Onde commercial software.
+ * This file is part of Carvetrace commercial software.
  * Use is governed by the proprietary license at the repository root
  * (see LICENSE file). Commercial license terms apply.
  *
@@ -18,7 +18,7 @@ import org.apache.kafka.clients.consumer.OffsetAndMetadata;
 import org.apache.kafka.common.TopicPartition;
 
 /**
- * Tracks the mapping between Onde HLC stamps and Kafka offsets so the pipeline can commit upstream
+ * Tracks the mapping between Carvetrace HLC stamps and Kafka offsets so the pipeline can commit upstream
  * offsets only for events whose {@code .ctp} files are durably written.
  *
  * <p>Workflow:
@@ -44,7 +44,7 @@ final class OffsetTracker {
 
     /**
      * Record that we observed an event at {@code (tp, offset)}. Called by the Kafka poller before
-     * it builds the {@link io.onde.witness.core.RawEvent}.
+     * it builds the {@link io.carvetrace.witness.core.RawEvent}.
      */
     synchronized void observe(TopicPartition tp, long offset, String sourcePosition) {
         sourcePositionToTp.put(sourcePosition, tp);

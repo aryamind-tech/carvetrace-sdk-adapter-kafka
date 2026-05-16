@@ -1,7 +1,7 @@
 /*
  * Copyright (c) 2026 Aryamind SARL. All rights reserved.
  *
- * This file is part of Onde commercial software.
+ * This file is part of Carvetrace commercial software.
  * Use is governed by the proprietary license at the repository root
  * (see LICENSE file). Commercial license terms apply.
  *
@@ -10,9 +10,9 @@
  */
 package io.carvetrace.adapters.kafka;
 
-import io.onde.witness.core.EventSource;
-import io.onde.witness.core.OffsetCommittable;
-import io.onde.witness.core.RawEvent;
+import io.carvetrace.witness.core.EventSource;
+import io.carvetrace.witness.core.OffsetCommittable;
+import io.carvetrace.witness.core.RawEvent;
 import java.time.Duration;
 import java.util.HashMap;
 import java.util.Map;
@@ -161,7 +161,7 @@ public final class KafkaEventSource implements EventSource, OffsetCommittable {
     }
 
     /**
-     * Inform the source that an event with a given Onde HLC has just been delivered to the
+     * Inform the source that an event with a given Carvetrace HLC has just been delivered to the
      * pipeline. Called by the pipeline immediately after assigning the HLC, so the offset tracker
      * can later commit the right Kafka offset for that event.
      */

@@ -1,7 +1,7 @@
 /*
  * Copyright (c) 2026 Aryamind SARL. All rights reserved.
  *
- * This file is part of Onde commercial software.
+ * This file is part of Carvetrace commercial software.
  * Use is governed by the proprietary license at the repository root
  * (see LICENSE file). Commercial license terms apply.
  *
@@ -10,9 +10,9 @@
  */
 package io.carvetrace.adapters.kafka;
 
-import io.onde.witness.core.EventSource;
-import io.onde.witness.core.EventSourceFactory;
-import io.onde.witness.core.SourceConfig;
+import io.carvetrace.witness.core.EventSource;
+import io.carvetrace.witness.core.EventSourceFactory;
+import io.carvetrace.witness.core.SourceConfig;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -22,10 +22,10 @@ import java.util.Objects;
 
 /**
  * SPI factory for {@link KafkaEventSource}. Registered via {@code
- * META-INF/services/io.onde.witness.core.EventSourceFactory}; discovered by the Witness server at
+ * META-INF/services/io.carvetrace.witness.core.EventSourceFactory}; discovered by the Witness server at
  * startup. Per the Option B distribution model ({@code SPEC_DECISIONS.md} D25 / D31) exactly one
  * {@link EventSourceFactory} should be on the classpath in any given Docker image — for the {@code
- * aryamind/onde-witness:0.1.0-kafka} image, that's this factory.
+ * aryamind/carvetrace-witness:0.1.0-kafka} image, that's this factory.
  */
 public final class KafkaEventSourceFactory implements EventSourceFactory {
 
