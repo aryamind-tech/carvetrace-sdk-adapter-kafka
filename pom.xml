@@ -13,7 +13,7 @@
     <name>CarveTrace SDK :: Adapter — Kafka</name>
     <description>
         Kafka EventSource adapter for CarveTrace. Implements the
-        carvetrace-sdk-java-core EventSource SPI for Kafka topic
+        carvetrace-sdk-java EventSource SPI for Kafka topic
         consumption. Supports the three operational modes: live embedded
         (annotation-driven), bridge (long-running consumer), batch
         (one-shot enumeration). Apache 2.0.
@@ -29,7 +29,7 @@
     <dependencies>
         <dependency>
             <groupId>com.carvetrace</groupId>
-            <artifactId>carvetrace-sdk-java-core</artifactId>
+            <artifactId>carvetrace-sdk-java</artifactId>
             <version>${carvetrace.version}</version>
         </dependency>
         <dependency>
